@@ -1,4 +1,4 @@
-### [[Api Interface]]
+### [[Interface]]
 
 ### Details
 
